@@ -1,5 +1,5 @@
 (function () {
-  const ca = "0x91dB2D817bBcBe96c1E8628b1136f5E76B9e173c";
+  const ca = "0x2261Ee2Fe8325aE5A8fF4dB0F44d49046ddb987a";
   const copyBtn = document.getElementById("copyBtn");
   const caText = document.getElementById("caText");
 
