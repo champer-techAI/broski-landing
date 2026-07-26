@@ -1,5 +1,5 @@
 (function () {
-  const ca = "0x2261Ee2Fe8325aE5A8fF4dB0F44d49046ddb987a";
+  const ca = "COMING SOON";
   const copyBtn = document.getElementById("copyBtn");
   const caText = document.getElementById("caText");
 
@@ -8,6 +8,16 @@
   }
 
   if (!copyBtn) return;
+
+  // No real address yet — disable copy
+  const hasRealCa = ca && ca !== "COMING SOON" && ca.trim().length > 0;
+
+  if (!hasRealCa) {
+    copyBtn.disabled = true;
+    copyBtn.textContent = "Soon";
+    copyBtn.title = "CA not set yet";
+    return;
+  }
 
   copyBtn.disabled = false;
   copyBtn.textContent = "Copy";
