@@ -1,5 +1,5 @@
 (function () {
-  const ca = "0x069E09d7b1c1A5266628551593A847c8023e9A3f";
+  const ca = "COMING SOON";
   const copyBtn = document.getElementById("copyBtn");
   const caText = document.getElementById("caText");
 
